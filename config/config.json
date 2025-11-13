@@ -1,0 +1,21 @@
+{
+  "development": {
+    "username": "epicuser",
+    "password": "epicpass123",
+    "database": "bookstore",
+    "host": "mysql",
+    "dialect": "mysql"
+  },
+  "test": {
+    "username": "epicuser",
+    "password": "epicpass123",
+    "database": "bookstore",
+    "host": "mysql",
+    "dialect": "mysql"
+  },
+  "production": {
+    "use_env_variable": "JAWSDB_URL",
+    "dialect": "mysql"
+  }
+}
+
